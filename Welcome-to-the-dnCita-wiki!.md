@@ -15,6 +15,4 @@ force right click = ***shift*** + ***right click***
 ___infos:___
 
 
-***dnCita.ini*** includes a set of areas for Diablo III.
-***
-> And that's the bottom line, 'cause Stone Cold said so! ;-)
+***dnCita.ini*** includes a set of areas for Diablo III.***
