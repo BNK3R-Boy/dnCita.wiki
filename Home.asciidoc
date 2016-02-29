@@ -1,0 +1,29 @@
+Welcome to the
+
+     _         ___ _ _        
+  __| |_ __   / __(_) |_ __ _ 
+ / _` | '_ \ / /  | | __/ _` |
+| (_| | | | / /___| | || (_| |
+ \__,_|_| |_\____/|_|\__\__,_|
+                              wiki!
+
+***
+
+___how to use:___
+
+record area = **alt** + **left click** (drag'n'drop from corner to corner)
+
+show/hide area = **alt** + **middle click**
+
+delete area = **alt** + **right click** (on area)
+
+force left click = **shift** + **left click**
+
+force right click = **shift** + **right click**
+
+
+***
+
+___infos:___
+
+**dnCita.ini** includes a set of areas for Diablo III.
