@@ -1,0 +1,5 @@
+Clicking into a forbidden area generates a beep tone.
+This increases or decreases based on the distance to the border where the click is finally executed.
+
+low = click close to a boundary region
+high = click close to the center
