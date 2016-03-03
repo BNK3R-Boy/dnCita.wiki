@@ -6,9 +6,3 @@ Welcome to the
 | (_| | | | / /___| | || (_| |
  \__,_|_| |_\____/|_|\__\__,_|
                               wiki!
-
-***
-
-___infos:___
-
-**dnCita.ini** includes a set of areas for Diablo III.
