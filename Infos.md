@@ -1,0 +1,1 @@
+dnCita.ini includes a set of areas for Diablo III. (1920x1080)
